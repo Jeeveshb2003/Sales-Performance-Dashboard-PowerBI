@@ -20,7 +20,8 @@ The dashboard provides KPIs, trends, category analysis, regional performance, cu
 │   ├── PowerQuery_Steps.md             # Power Query M code & transformation steps
 │   └── DAX_Measures.md                 # Key DAX measures for the model
 ├── docs/
-│   └── Dashboard_Build_Guide.md        # Step-by-step guide to build the dashboard in Power BI Desktop
+│   ├── Dashboard_Build_Guide.md        # Step-by-step guide to build the dashboard in Power BI Desktop
+│   └── Native_PowerBI_AI_Visuals.md    # Guide to native AI visuals you can enable
 ├── README.md                           # This file
 └── LICENSE
 ```
@@ -42,6 +43,7 @@ The dashboard provides KPIs, trends, category analysis, regional performance, cu
 5. Apply Power Query steps from `powerbi/PowerQuery_Steps.md`.
 6. Add DAX measures from `powerbi/DAX_Measures.md`.
 7. Build the visuals as described.
+8. Optionally enable native AI visuals — see `docs/Native_PowerBI_AI_Visuals.md`.
 
 ## Key Features of the Dashboard
 - KPI cards: Total Sales, Total Profit, Profit Margin %, Order Count
@@ -53,6 +55,7 @@ The dashboard provides KPIs, trends, category analysis, regional performance, cu
 - Top customers / products
 - Slicers for Region, Segment, Category, Year
 - YoY comparison and growth %
+- Native AI visuals (Key Influencers, Decomposition Tree, Forecasting, Anomaly Detection, Q&A, Smart Narrative)
 
 ## Author
 Jeevesh Bhatia  
