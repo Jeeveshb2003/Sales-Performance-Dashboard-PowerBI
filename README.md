@@ -8,19 +8,19 @@ The dashboard provides KPIs, trends, category analysis, regional performance, cu
 ## Dashboard Screenshots
 
 ### Executive Overview
-![Executive Overview](docs/screenshots/01_Executive_Overview.png)
+![Executive Overview](docs/screenshots/01_Executive_Overview.svg)
 
 ### Profitability Deep Dive
-![Profitability Deep Dive](docs/screenshots/02_Profitability_Deep_Dive.png)
+![Profitability Deep Dive](docs/screenshots/02_Profitability_Deep_Dive.svg)
 
 ### Native AI Visuals
-![Native AI Visuals](docs/screenshots/03_AI_Visuals.png)
+![Native AI Visuals](docs/screenshots/03_AI_Visuals.svg)
 
 ### DAX Measures Showcase
-![DAX Measures Showcase](docs/screenshots/04_DAX_Measures_Showcase.png)
+![DAX Measures Showcase](docs/screenshots/04_DAX_Measures_Showcase.svg)
 
 ### Customer & Shipping Analysis
-![Customer & Shipping](docs/screenshots/05_Customer_Shipping.png)
+![Customer & Shipping](docs/screenshots/05_Customer_Shipping.svg)
 
 ## Dataset Source
 - Original: Superstore Sales Dataset (Kaggle / public Tableau sample)
@@ -30,17 +30,17 @@ The dashboard provides KPIs, trends, category analysis, regional performance, cu
 ## Project Structure
 ```
 ├── data/
-│   └── superstore_dataset.csv          # Cleaned dataset
+│   └── superstore_dataset.csv
 ├── python/
-│   └── data_prep.py                    # Python script for data exploration & cleaning
+│   └── data_prep.py
 ├── powerbi/
-│   ├── PowerQuery_Steps.md             # Power Query M code & transformation steps
-│   └── DAX_Measures.md                 # Key DAX measures for the model
+│   ├── PowerQuery_Steps.md
+│   └── DAX_Measures.md
 ├── docs/
-│   ├── Dashboard_Build_Guide.md        # Step-by-step guide to build the dashboard in Power BI Desktop
-│   ├── Native_PowerBI_AI_Visuals.md    # Guide to native AI visuals you can enable
-│   └── screenshots/                    # Dashboard screenshots
-├── README.md                           # This file
+│   ├── Dashboard_Build_Guide.md
+│   ├── Native_PowerBI_AI_Visuals.md
+│   └── screenshots/
+├── README.md
 └── LICENSE
 ```
 
@@ -51,29 +51,15 @@ The dashboard provides KPIs, trends, category analysis, regional performance, cu
 - **Power BI Desktop** – data model, visualizations, interactive dashboard
 
 ## Quick Start
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/Jeeveshb2003/Sales-Performance-Dashboard-PowerBI.git
-   ```
-2. Open Power BI Desktop.
-3. Follow the detailed instructions in `docs/Dashboard_Build_Guide.md`.
-4. Import `data/superstore_dataset.csv`.
-5. Apply Power Query steps from `powerbi/PowerQuery_Steps.md`.
-6. Add DAX measures from `powerbi/DAX_Measures.md`.
-7. Build the visuals as described.
-8. Optionally enable native AI visuals — see `docs/Native_PowerBI_AI_Visuals.md`.
+1. Clone this repository
+2. Open Power BI Desktop
+3. Follow `docs/Dashboard_Build_Guide.md`
+4. Import the CSV and apply the Power Query + DAX steps
 
 ## Key Features of the Dashboard
-- KPI cards: Total Sales, Total Profit, Profit Margin %, Order Count
-- Monthly / Yearly sales trend line chart
-- Sales & Profit by Category / Sub-Category (bar & treemap)
-- Regional map or bar chart
-- Segment breakdown (Consumer, Corporate, Home Office)
-- Discount impact on profit (scatter)
-- Top customers / products
-- Slicers for Region, Segment, Category, Year
-- YoY comparison and growth %
-- Native AI visuals (Key Influencers, Decomposition Tree, Forecasting, Anomaly Detection, Q&A, Smart Narrative)
+- KPI cards, trends, category/segment/region analysis
+- Profitability deep dive and customer insights
+- Time intelligence (YTD, YoY) and native AI visuals
 
 ## Author
 Jeevesh Bhatia  
