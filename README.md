@@ -5,22 +5,7 @@ This project demonstrates a complete Sales Performance Dashboard built using **P
 
 The dashboard provides KPIs, trends, category analysis, regional performance, customer segments, and profitability insights.
 
-## Dashboard Screenshots
-
-### Executive Overview
-![Executive Overview](docs/screenshots/01_Executive_Overview.svg)
-
-### Profitability Deep Dive
-![Profitability Deep Dive](docs/screenshots/02_Profitability_Deep_Dive.svg)
-
-### Native AI Visuals
-![Native AI Visuals](docs/screenshots/03_AI_Visuals.svg)
-
-### DAX Measures Showcase
-![DAX Measures Showcase](docs/screenshots/04_DAX_Measures_Showcase.svg)
-
-### Customer & Shipping
-![Customer & Shipping](docs/screenshots/05_Customer_Shipping.svg)
+Screenshots of the dashboard are available in the `docs/screenshots/` folder.
 
 ## Dataset Source
 - Original: Superstore Sales Dataset (Kaggle / public Tableau sample)
