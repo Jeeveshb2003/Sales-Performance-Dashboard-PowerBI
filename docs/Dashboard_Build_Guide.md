@@ -34,7 +34,6 @@ Copy all measures from `../powerbi/DAX_Measures.md`.
   - Total Profit
   - Profit Margin %
   - Order Count
-- **Line Chart**: Sales & Profit over time (Order Date / Month)
 - **Bar Chart**: Sales by Category
 - **Donut / Pie**: Sales by Segment
 - **Map or Bar**: Sales by Region / State
@@ -64,7 +63,7 @@ Copy all measures from `../powerbi/DAX_Measures.md`.
 - West and East regions typically strongest
 
 ## Screenshots
-Add your final dashboard screenshots to the `docs/` folder and update this guide.
+Add your final dashboard screenshots to the `docs/screenshots/` folder and update this guide.
 
 ---
 *Built for educational and portfolio purposes.*
