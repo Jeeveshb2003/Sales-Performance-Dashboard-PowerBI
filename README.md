@@ -1,33 +1,34 @@
-# Sales Performance Dashboard - Power BI Project
+# Sales Performance Dashboard – Power BI
 
-## Overview
-This project demonstrates a complete Sales Performance Dashboard built using **Power BI**, **Power Query (M)**, and **DAX**. The dataset is the classic **Sample Superstore** sales data (approximately 10,000 orders), originally from Tableau/Kaggle, covering 2019–2022 fictional retail transactions.
+Interactive sales performance dashboard built in **Power BI Desktop** using Power Query and DAX.
 
-The dashboard provides KPIs, trends, category analysis, regional performance, customer segments, and profitability insights.
+## What I Built
+- Multi-page dashboard covering Executive Overview, Profitability Deep Dive, and Customer & Shipping analysis
+- KPI cards for Total Sales, Total Profit, Profit Margin %, and Order Count
+- Visuals for category, segment, and regional performance
+- Custom DAX measures and Power Query transformations on the Sample Superstore dataset (2019–2022)
+- Python script for initial data preparation and cleaning
 
-Screenshots of the dashboard are available in the `docs/screenshots/` folder.
+## Tech Stack
+- **Power BI Desktop** – dashboard design and visualization
+- **Power Query (M)** – data import, cleaning, and model preparation
+- **DAX** – calculated measures (sales, profit, margin, etc.)
+- **Python** – data preparation (`scripts/data_prep.py`)
 
-## Dataset Source
-- Original: Superstore Sales Dataset (Kaggle / public Tableau sample)
-- Local file: `data/superstore_dataset.csv`
+## Dataset
+Sample Superstore sales data (~10,000 orders), publicly available from Tableau/Kaggle.
+
+## Screenshots
+Dashboard visuals are in the `docs/screenshots/` folder.
 
 ## Project Structure
 ```
-├── data/
-├── scripts/
-│   └── data_prep.py
-├── powerbi/
-├── docs/
-│   └── screenshots/
-├── README.md
-└── LICENSE
+├── data/                  # Dataset
+├── scripts/               # Python data prep
+├── powerbi/               # Power Query steps & DAX measures
+├── docs/                  # Screenshots & supporting notes
+└── README.md
 ```
-
-## Quick Start
-1. Clone the repository
-2. Open Power BI Desktop
-3. Follow `docs/Dashboard_Build_Guide.md`
-4. Import the CSV and apply the Power Query + DAX steps
 
 ## Author
 Jeevesh Bhatia  
